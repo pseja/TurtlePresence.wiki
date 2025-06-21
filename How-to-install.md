@@ -36,7 +36,7 @@ This addon requires a specific launcher setup to work correctly.
 
 You can skip these steps if you're not using the Turtle WoW launcher.
 
-1. Open the Turtle WoW Launcher and go to the `MODS` section.
+1. Open the Turtle WoW launcher and go to the `MODS` section.
 2. **DISABLE** the official `discordOverlay` mod.
 3. **ENABLE** the `SuperWoWhook` mod. This is required for the addon to export character data.
 
