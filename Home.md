@@ -1,3 +1,0 @@
-# Home
-
-## TurtlePresence Wiki
