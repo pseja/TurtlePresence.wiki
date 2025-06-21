@@ -1,4 +1,3 @@
-# How to install
 ## 1. Prerequisites
 - You must have [Python 3](https://www.python.org/downloads/) installed on your system.
 - If you're not using the Turtle WoW launcher you have to setup SuperWoW; you can read about that [here](https://turtle-wow.fandom.com/wiki/Client_Fixes_and_Tweaks#SuperWoW).
